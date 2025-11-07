@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Inscrição para Feira de Profissões 2025</title>
+
+<style>
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #ffffff;
+    margin: 0;
+    padding: 20px;
+}
+
+h1, h2 {
+    text-align: center;
+    color: #0e090d;
+    margin-bottom: 10px;
+}
+
+.form-section {
+    max-width: 600px;
+    margin: 40px auto;
+    background: #c785ae;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    font-weight: 500;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    margin-top: 5px;
+    box-sizing: border-box;
+}
+
+textarea {
+    resize: none;
+}
+
+.radio-group, .checkbox-group {
+    margin-top: 10px;
+}
+
+.radio-group input, .checkbox-group input {
+    width: auto;
+    margin-right: 5px;
+}
+
+button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+.submit-btn {
+    background: #e97daf;
+    color: #fff;
+}
+
+.reset-btn {
+    background:#efccec;
+    color: #333;
+    margin-left: 10px;
+}
+
+fieldset {
+    border: none;
+    margin-bottom: 25px;
+    padding: 0;
+}
+
+legend {
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #ffffff;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 30px 0;
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+
+th, td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+th {
+    background: #da74ac;
+    color: #fff;
+}
+
+a {
+    color: #da74ac;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.topo-links {
+    text-align: center;
+    margin-bottom: 25px;
+}
+</style>
+</head>
+<body>
+
+<h1>Inscrição para Feira de Profissões 2025</h1>
+<p style="text-align:center;">Preencha o formulário abaixo para participar das palestras e workshops.</p>
+
+<div class="topo-links">
+  <a href="#mensagem">Ir para Mensagem</a> |
+  <a href="#tabela-profissoes">Exemplos de Profissões</a>
+</div>
+
+<section class="form-section">
+<form method="post" action="#">
+
+  <fieldset>
+    <legend>Dados Pessoais</legend>
+    <label>Nome completo:<input type="text" name="nome" required minlength="5" maxlength="80"></label>
+    <label>E-mail:<input type="email" name="email" required></label>
+    <label>Telefone:<input type="text" name="telefone" placeholder="(11)98765-4321" pattern="\(\d{2}\)\d{5}-\d{4}" maxlength="14" required></label>
+    <label>CPF:<input type="text" name="cpf" placeholder="XXX.XXX.XXX-XX" pattern="\d{3}\.\d{3}\.\d{3}-\d{2}" title="Formato: XXX.XXX.XXX-XX" required></label>
+    <label>CEP:<input type="text" name="cep" placeholder="XXXXX-XXX" pattern="\d{5}-\d{3}" title="Formato: XXXXX-XXX" required></label>
+  </fieldset>
+
+  <fieldset>
+    <legend>Informações Complementares</legend>
+    <label id="mensagem">Mensagem:<textarea name="mensagem" required minlength="10"></textarea></label>
+    <label>Área de interesse:<select name="area" required>
+      <option value="">Selecione...</option>
+      <option value="tecnologia">Tecnologia</option>
+      <option value="saude">Saúde</option>
+      <option value="engenharia">Engenharia</option>
+    </select></label>
+
+    <p>Turno preferido:</p>
+    <div class="radio-group">
+      <label><input type="radio" name="turno" value="manha" required> Manhã</label>
+      <label><input type="radio" name="turno" value="tarde"> Tarde</label>
+      <label><input type="radio" name="turno" value="noite"> Noite</label>
+    </div>
+
+    <p>Interesses:</p>
+    <div class="checkbox-group">
+      <label><input type="checkbox" name="interesses" value="palestras"> Palestras</label>
+      <label><input type="checkbox" name="interesses" value="workshops"> Workshops</label>
+      <label><input type="checkbox" name="interesses" value="laboratorios"> Visitas em Laboratórios</label>
+    </div>
+
+    <label>Enviar arquivo (PDF):<input type="file" name="arquivo" accept="application/pdf"></label>
+  </fieldset>
+
+  <button type="submit" class="submit-btn">Enviar</button>
+  <button type="reset" class="reset-btn">Limpar</button>
+</form>
+</section>
+
+<section class="form-section" id="tabela-profissoes">
+<h2>Exemplos de Profissões e Palestras</h2>
+<table>
+  <thead>
+    <tr><th>Profissão</th><th>Palestra/Workshop</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Engenheiro de Software</td><td>Introdução a Desenvolvimento Ágil</td></tr>
+
+    <tr><td>Designer Gráfico</td><td>Criação de Interfaces Intuitivas</td></tr>
+    <tr><td>Engenheiro Civil</td><td>Planejamento de Obras Sustentáveis</td></tr>
+  </tbody>
+</table>
+</section>
+
+</body>
+</html>
